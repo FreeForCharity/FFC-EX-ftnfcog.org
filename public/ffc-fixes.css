@@ -86,3 +86,21 @@ a:focus-visible, button:focus-visible, [role="button"]:focus-visible, .navbar-to
 /* Phone menu: the arrow of a nested heading stays beside its name. */
 .side-nav .navbar-nav ul .menu-item-has-children > a { position: relative; display: block; }
 .side-nav .navbar-nav ul .menu-item-has-children > a .svg-icon { top: 50% !important; margin-top: 0; }
+
+/* Narrow phones (320px): a two-column list pushed the page sideways. */
+.wp-block-column { min-width: 0; overflow-wrap: anywhere; }
+.wpr-grid-item-title a { line-height: 1.15 !important; }
+
+/* Printing: closed creeds came out empty and white titles as grey smudges. */
+@media print {
+  .elementor-toggle .elementor-tab-content { display: block !important; }
+  .elementor-heading-title, .entry-cover-image .entry-title, .entry-cover-image .entry-meta, .entry-cover-image .entry-meta a { color: #000 !important; text-shadow: none !important; }
+  .navbar, #ffc-standard-footer, .site-footer { display: none !important; }
+}
+
+/* Browsers with scripts switched off: show what a script would have revealed. */
+@media (scripting: none) {
+  .elementor-invisible { visibility: visible !important; }
+  .wpr-grid, .custom-header .site-branding { opacity: 1 !important; }
+  .elementor-toggle .elementor-tab-content { display: block !important; }
+}
