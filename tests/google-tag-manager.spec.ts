@@ -16,6 +16,7 @@ import { testConfig } from './test.config'
 
 /** Helper: wait for the GTM script element to be injected by Next.js */
 async function waitForGtmScript(page: import('@playwright/test').Page) {
+  test.skip(!testConfig.googleTagManager.configured, 'No GTM container for this site yet')
   await page.waitForFunction(() => document.querySelector('script[id="gtm-script"]') !== null, {
     timeout: 15000,
   })
@@ -54,6 +55,7 @@ test.describe('Google Tag Manager Integration', () => {
   })
 
   test('should have GTM noscript fallback in body', async ({ page }) => {
+    test.skip(!testConfig.googleTagManager.configured, 'No GTM container for this site yet')
     await page.goto('/')
 
     // The noscript iframe is rendered server-side (not lazy-loaded)
@@ -78,6 +80,7 @@ test.describe('Google Tag Manager Integration', () => {
   })
 
   test('should load GTM script after page interaction', async ({ page }) => {
+    test.skip(!testConfig.googleTagManager.configured, 'No GTM container for this site yet')
     await page.goto('/')
     await waitForGtmScript(page)
 
@@ -98,6 +101,7 @@ test.describe('Google Tag Manager Integration', () => {
   })
 
   test('should emit Google Consent Mode defaults before GTM starts', async ({ page }) => {
+    test.skip(!testConfig.googleTagManager.configured, 'No GTM container for this site yet')
     await page.goto('/')
     await waitForGtmScript(page)
     await waitForDataLayer(page)
