@@ -7,7 +7,7 @@
 .page-id-10234 .elementor-top-section:first-child .elementor-heading-title,
 .page-id-10229 .elementor-top-section:first-child .elementor-heading-title,
 .page-id-10215 .elementor-top-section:first-child .elementor-heading-title,
-.page-id-842 .elementor-top-section:first-child .elementor-heading-title,
+.page-id-842 .elementor-heading-title,
 .page-id-912 .elementor-top-section:first-child .elementor-heading-title,
 .page-id-6382 .elementor-heading-title,
 .page-id-1186 .elementor-top-section:first-child .elementor-heading-title,
@@ -16,7 +16,7 @@
   text-shadow: 0 0 4px rgba(0, 0, 0, .95), 0 2px 12px rgba(0, 0, 0, .85), 0 0 28px rgba(0, 0, 0, .6);
 }
 .page-id-912 .elementor-top-section:first-child .elementor-heading-title,
-.page-id-842 .elementor-top-section:first-child .elementor-heading-title { line-height: 1.25; }
+.page-id-842 .elementor-heading-title { line-height: 1.25; }
 .single .entry-cover-image .entry-title,
 .single .entry-cover-image .entry-meta { text-shadow: 0 1px 6px rgba(0, 0, 0, .9), 0 0 18px rgba(0, 0, 0, .7); }
 
@@ -79,3 +79,10 @@ a:focus-visible, button:focus-visible, [role="button"]:focus-visible, .navbar-to
   .navbar .navbar-collapse, .navbar .header-menu-wrapper { flex: 1 1 auto; max-width: 760px; width: 760px; margin-left: auto; }
   #menu-top-menu-1 { flex-wrap: nowrap; }
 }
+
+/* Lists of events: view buttons and "Load More" needed the old server. */
+.tax-mec_category .mec-totalcal-box, .tax-mec_category .mec-load-more-wrap { display: none !important; }
+.mec-event-list-standard { padding-top: 30px; }
+/* Phone menu: the arrow of a nested heading stays beside its name. */
+.side-nav .navbar-nav ul .menu-item-has-children > a { position: relative; display: block; }
+.side-nav .navbar-nav ul .menu-item-has-children > a .svg-icon { top: 50% !important; margin-top: 0; }
