@@ -41,3 +41,41 @@
 
 /* Policy links in the footer: easier to tap on a phone. */
 @media (max-width: 781px) { #ffc-standard-footer nav a { display: inline-block; padding: 6px 4px; } }
+
+/* Leaders' names on light clothing. */
+.page-id-6382 .elementor-icon-box-title, .page-id-6382 .elementor-icon-box-title a { text-shadow: 0 0 4px rgba(0, 0, 0, .95), 0 2px 10px rgba(0, 0, 0, .9), 0 0 24px rgba(0, 0, 0, .7); }
+
+/* Main menu: one row when there is room, and the last drop-down stays on screen. */
+@media (min-width: 1025px) {
+  #menu-top-menu-1 > li:last-child > .sub-menu { left: auto !important; right: 0; transform: none; }
+  #menu-top-menu-1 > li:last-child > .sub-menu::before { left: auto; right: 24px; }
+  body.header-search-hidden .navbar .header-logo-wrapper { max-width: 40%; }
+  .navbar .header-menu-wrapper, .navbar .menu-wrapper { flex: 1 1 auto; max-width: none; width: auto; }
+}
+@media (min-width: 1025px) and (max-width: 1199px) {
+  #menu-top-menu-1 .sub-menu .sub-menu { left: auto !important; right: 100%; }
+}
+
+/* Home page on a phone held sideways: the title stays below the header. */
+@media (max-height: 480px) and (orientation: landscape) {
+  .home .custom-header .site-title { font-size: 32px; line-height: 1.2; }
+  .home .custom-header .site-branding { top: 58% !important; }
+  .home #scroll-to-content { display: none; }
+}
+
+/* Small print and buttons with enough contrast. */
+.entry-meta, .entry-meta a, .wpr-grid-item-date, .wpr-grid-item-date span, .wpr-grid-item-taxonomies, .wpr-grid-item-taxonomies a,
+.wpr-grid-item .inner-block > span, .wpr-grid-item .inner-block > a:not([class]), .mec-wrap .mec-events-abbr, .mec-wrap .mec-single-event-date abbr,
+.mec-wrap .mec-single-event-time abbr, .mec-wrap .mec-event-meta dd, .elementor-widget-text-editor figcaption { color: #5f5f5f; }
+.entry-cover-image .entry-meta, .entry-cover-image .entry-meta a { color: #fff; }
+.entry-content a.wp-block-button__link, .elementor-widget a.wp-block-button__link { color: #fff !important; }
+.elementor-social-icon-instagram i { color: #fff !important; }
+
+/* Always show where the keyboard is. */
+a:focus-visible, button:focus-visible, [role="button"]:focus-visible, .navbar-toggle:focus-visible, .wpr-grid a:focus-visible { outline: 3px solid #c62828 !important; outline-offset: 2px; }
+.side-nav a:focus-visible, .side-nav button:focus-visible, .has-header-image .navbar a:focus-visible, #ffc-standard-footer a:focus-visible { outline-color: #fff !important; }
+.side-nav .menu-item-has-children > a { cursor: pointer; }
+@media (min-width: 1200px) {
+  .navbar .navbar-collapse, .navbar .header-menu-wrapper { flex: 1 1 auto; max-width: 760px; width: 760px; margin-left: auto; }
+  #menu-top-menu-1 { flex-wrap: nowrap; }
+}
