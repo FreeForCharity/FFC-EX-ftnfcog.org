@@ -116,3 +116,11 @@ a:focus-visible, button:focus-visible, [role="button"]:focus-visible, .navbar-to
 /* This lesson page has no side margins of its own. */
 .postid-3066 .wp-block-button__link { color: #fff !important; }
 .postid-3066 .site-content > p, .postid-3066 .site-content > .wp-block-buttons { padding-left: 24px; padding-right: 24px; }
+
+/* The choices inside the cookie notice. */
+#ffc-cookie-choices { margin: 0 0 12px; }
+#ffc-cookie-choices[hidden] { display: none; }
+#ffc-cookie-choices label { display: block; margin: 0 0 6px; color: #222; font: inherit; }
+#ffc-cookie-choices input { width: auto; margin: 0 6px 0 0; vertical-align: middle; }
+#ffc-cookie-choices button { padding: 6px 14px; border: 0; border-radius: 4px; background: #333; color: #fff; font: inherit; cursor: pointer; }
+#ffc-cookie-notice button { margin-bottom: 4px !important; }

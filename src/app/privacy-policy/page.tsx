@@ -21,7 +21,7 @@ export default function PrivacyPolicy() {
             <strong>Privacy Policy</strong>
           </h1>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            <em>Effective Date: 08-30-2026</em>
+            <em>Effective Date: 12-26-2026</em>
           </p>
 
           {/* Section 1 */}
@@ -86,16 +86,14 @@ export default function PrivacyPolicy() {
           </p>
 
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500] mt-[1em]">
-            <strong>3.2. Microsoft Forms - Application Forms</strong>
+            <strong>3.2. Microsoft Forms - Contact and Prayer Request Forms</strong>
           </p>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            We use Microsoft Forms (forms.office.com) for our charity application process. When you
-            submit an application through our website:
+            We use Microsoft Forms (forms.office.com) for the contact and prayer request forms we publish. When you send us one of those forms:
           </p>
           <ul className="list-inside list-disc space-y-[4px] pb-[1em]">
             <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
-              <strong>Data Collected:</strong> Information you provide in the application form
-              (name, email, organization details, etc.)
+              <strong>Data Collected:</strong> Information you provide in the form (name, email, your message or prayer request, etc.)
             </li>
             <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
               <strong>Third-Party Processing:</strong> Microsoft Forms is a service provided by
@@ -124,7 +122,7 @@ export default function PrivacyPolicy() {
             <strong>3.3. Embedded Content from Other Websites</strong>
           </p>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            Articles on this site may include embedded content (e.g., videos, images, articles).
+            Pages on this site include embedded content, such as our sermon videos from YouTube.
             Embedded content from other websites behaves as if you have visited the other website
             directly. These websites may:
           </p>
@@ -167,8 +165,7 @@ export default function PrivacyPolicy() {
               the services and resources provided.
             </li>
             <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
-              <strong>To Process Transactions:</strong> Information provided during transactions is
-              used strictly for order processing.
+              <strong>To Process Transactions:</strong> Information you provide with a donation is used to process it and to send your receipt. Our Give link opens a donation page hosted by Stripe, which handles your payment details under its own privacy policy.
             </li>
             <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
               <strong>To Send Periodic Emails:</strong> Using the email address to send information
