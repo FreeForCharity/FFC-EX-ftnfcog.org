@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Faith Temple NFCOG//ftnfcog.org//EN
+BEGIN:VEVENT
+UID:virtual-prayer-and-bible-lessons@ftnfcog.org
+DTSTAMP:20261226T000000Z
+DTSTART:20250220T000000Z
+DTEND:20250220T010000Z
+SUMMARY:Virtual Prayer and Bible lessons
+URL:https://ftnfcog.org/events/virtual-prayer-and-bible-lessons/
+END:VEVENT
+END:VCALENDAR

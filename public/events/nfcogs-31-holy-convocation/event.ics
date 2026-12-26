@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Faith Temple NFCOG//ftnfcog.org//EN
+BEGIN:VEVENT
+UID:nfcogs-31-holy-convocation@ftnfcog.org
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270710
+SUMMARY:NFCOG’s 31st Annual Holy Convocation
+URL:https://ftnfcog.org/events/nfcogs-31-holy-convocation/
+END:VEVENT
+END:VCALENDAR

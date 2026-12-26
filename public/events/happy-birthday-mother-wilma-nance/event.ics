@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Faith Temple NFCOG//ftnfcog.org//EN
+BEGIN:VEVENT
+UID:happy-birthday-mother-wilma-nance@ftnfcog.org
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:Happy Birthday Mother Wilma Nance
+URL:https://ftnfcog.org/events/happy-birthday-mother-wilma-nance/
+END:VEVENT
+END:VCALENDAR

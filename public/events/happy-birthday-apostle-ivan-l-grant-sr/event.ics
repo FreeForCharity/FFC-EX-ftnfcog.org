@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Faith Temple NFCOG//ftnfcog.org//EN
+BEGIN:VEVENT
+UID:happy-birthday-apostle-ivan-l-grant-sr@ftnfcog.org
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Happy Birthday Apostle Ivan L Grant Sr
+URL:https://ftnfcog.org/events/happy-birthday-apostle-ivan-l-grant-sr/
+END:VEVENT
+END:VCALENDAR

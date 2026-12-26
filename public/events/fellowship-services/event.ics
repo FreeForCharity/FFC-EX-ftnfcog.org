@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Faith Temple NFCOG//ftnfcog.org//EN
+BEGIN:VEVENT
+UID:fellowship-services@ftnfcog.org
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20260211
+DTEND;VALUE=DATE:20260216
+SUMMARY:Apostle Ivan Grant @ New St Mark
+URL:https://ftnfcog.org/events/fellowship-services/
+END:VEVENT
+END:VCALENDAR
