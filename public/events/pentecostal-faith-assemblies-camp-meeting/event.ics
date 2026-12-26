@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Faith Temple NFCOG//ftnfcog.org//EN
+BEGIN:VEVENT
+UID:pentecostal-faith-assemblies-camp-meeting@ftnfcog.org
+DTSTAMP:20261226T000000Z
+DTSTART:20240721T140000Z
+DTEND:20240721T170000Z
+SUMMARY:Pentecostal Faith Assemblies Camp Meeting
+URL:https://ftnfcog.org/events/pentecostal-faith-assemblies-camp-meeting/
+END:VEVENT
+END:VCALENDAR

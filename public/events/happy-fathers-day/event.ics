@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Faith Temple NFCOG//ftnfcog.org//EN
+BEGIN:VEVENT
+UID:happy-fathers-day@ftnfcog.org
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Happy Father’s Day
+URL:https://ftnfcog.org/events/happy-fathers-day/
+END:VEVENT
+END:VCALENDAR
