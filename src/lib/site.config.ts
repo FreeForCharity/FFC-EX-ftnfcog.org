@@ -202,9 +202,8 @@ export const siteConfig: SiteConfig = {
     'The mission of the Faith Temple is to provide an environment that promotes spiritual growth through prayer, praise, and worship.',
   shortDescription:
     'The mission of the Faith Temple is to provide an environment that promotes spiritual growth through prayer, praise, and worship.',
-  // No custom domain yet (public/CNAME absent), so the site is served from
-  // the GitHub Pages project URL. Switch to https://ftnfcog.org at DNS cutover.
-  url: 'https://freeforcharity.github.io',
+  // The custom domain in public/CNAME.
+  url: 'https://ftnfcog.org',
   twitterHandle: '@ftnfcog',
   contactEmail: 'admin@ftnfcog.org',
   keywords: [
