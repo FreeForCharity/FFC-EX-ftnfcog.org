@@ -87,11 +87,14 @@ export default function SupportingOrgDisclosure() {
         <li className={li}>
           {analyticsEnabled ? (
             <>
-              <strong>Analytics.</strong> Website analytics are collected through a tag manager set up for this site. Where the law requires it, analytics cookies wait for your consent, and everywhere you can decline them. See our Cookie Policy.
+              <strong>Analytics.</strong> Website analytics are collected through a tag manager set
+              up for this site. Where the law requires it, analytics cookies wait for your consent,
+              and everywhere you can decline them. See our Cookie Policy.
             </>
           ) : (
             <>
-              <strong>Analytics.</strong> No analytics or advertising tag is loaded on this site yet. When one is added, it will follow the choices described in our Cookie Policy.
+              <strong>Analytics.</strong> No analytics or advertising tag is loaded on this site
+              yet. When one is added, it will follow the choices described in our Cookie Policy.
             </>
           )}
         </li>

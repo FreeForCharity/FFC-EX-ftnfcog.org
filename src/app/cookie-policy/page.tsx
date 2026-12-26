@@ -111,17 +111,18 @@ export default function CookiePolicy() {
             <strong>3.2 Functional Cookies (Always Active)</strong>
           </p>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            These cookies enable essential functionality such as donation processing and our contact and prayer request forms. They are necessary for these services to work and cannot be disabled if you wish
-            to use these features.
+            These cookies enable essential functionality such as donation processing and our contact
+            and prayer request forms. They are necessary for these services to work and cannot be
+            disabled if you wish to use these features.
           </p>
 
           {/* Microsoft Forms */}
           <div className="bg-gray-50 p-4 rounded-lg mb-4">
             <h4 className="font-semibold mb-2 text-[#333]">Microsoft Forms</h4>
             <p className="text-sm mb-2 text-[#666]">
-              Used for the contact and prayer request forms we publish. Microsoft Forms may load additional third-party
-              services (including HubSpot) for form analytics and feedback collection. These
-              services are controlled by Microsoft.
+              Used for the contact and prayer request forms we publish. Microsoft Forms may load
+              additional third-party services (including HubSpot) for form analytics and feedback
+              collection. These services are controlled by Microsoft.
             </p>
             <div className="overflow-x-auto">
               <table className="w-full text-sm">
@@ -135,7 +136,9 @@ export default function CookiePolicy() {
                 <tbody>
                   <tr className="border-b">
                     <td className="py-2 pr-4 font-mono text-[#666]">Microsoft Forms</td>
-                    <td className="py-2 pr-4 text-[#666]">Contact and prayer request form processing</td>
+                    <td className="py-2 pr-4 text-[#666]">
+                      Contact and prayer request form processing
+                    </td>
                     <td className="py-2 text-[#666]">When you open one of our forms</td>
                   </tr>
                   <tr>
