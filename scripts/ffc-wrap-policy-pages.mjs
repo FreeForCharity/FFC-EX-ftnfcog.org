@@ -39,6 +39,9 @@ export const POLICY_ROUTES = [
 
 export const WRAP_MARKER = 'ffc-policy-content';
 
+/** `depth` value for a page served from any path (404.html): use `/` URLs. */
+export const ROOT = 'root';
+
 /**
  * Find the element that opens at `start` (index of its `<`) and return the
  * index just past its matching close tag, counting nested tags of the same
@@ -160,7 +163,8 @@ function lift(url, up) {
  * correct under a Pages basePath.
  */
 export function liftRelativeUrls(html, depth) {
-  const up = '../'.repeat(depth);
+  // 404.html is served at any depth, so it needs root-absolute URLs ('/').
+  const up = depth === ROOT ? '/' : '../'.repeat(depth);
   if (!up) return html;
   return String(html)
     .replace(URL_ATTRS, (m, a, q, v) => `${a}${q}${lift(v, up)}${q}`)
@@ -242,6 +246,31 @@ export function wrapPolicyPage(shellHtml, policyHtml, route, depthOverride) {
   return out;
 }
 
+/**
+ * The home page as a shell for inner pages. WordPress themes such as Inspiro
+ * put a full-screen welcome banner between the header and the content and make
+ * the header see-through on top of it. On a policy page that would fill the
+ * first screen with the banner and hide the first lines behind the header, so
+ * drop the banner and the body classes that belong to it.
+ */
+export function innerPageShell(html) {
+  let s = String(html);
+  const m = /<div\b[^>]*\sclass=["']custom-header["'][^>]*>/i.exec(s);
+  if (m) {
+    const end = matchingClose(s, m.index, 'div');
+    if (end !== -1) s = s.slice(0, m.index) + s.slice(end);
+    s = s.replace(/<script\b[^>]*\ssrc=["'][^"']*custom-header[^"']*["'][^>]*>\s*<\/script>/gi, '');
+    s = s.replace(/(<body\b[^>]*\sclass=)(["'])([^"']*)\2/i, (x, a, q, v) => {
+      const drop = /^(?:home|blog|inspiro-front-page|has-header-(?:image|video)|page-id-\d+)$/;
+      return `${a}${q}${v
+        .split(/\s+/)
+        .filter((c) => c && !drop.test(c))
+        .join(' ')}${q}`;
+    });
+  }
+  return s;
+}
+
 /** A page Next.js rendered (it loads /_next/ chunks), not a cloned WordPress page. */
 export function isNextBuilt(html) {
   return /<script\b[^>]*\ssrc=["'][^"']*\/_next\/static\//i.test(String(html));
@@ -251,7 +280,7 @@ export function isNextBuilt(html) {
 export function wrapPolicyPages(outDir) {
   const shellPath = join(outDir, 'index.html');
   if (!existsSync(shellPath)) return [];
-  const shell = readFileSync(shellPath, 'utf8');
+  const shell = innerPageShell(readFileSync(shellPath, 'utf8'));
   const done = [];
   for (const route of POLICY_ROUTES) {
     // trailingSlash: true exports route/index.html; the default exports
@@ -270,6 +299,18 @@ export function wrapPolicyPages(outDir) {
       if (!wrapped) continue;
       writeFileSync(p, wrapped);
       if (!done.includes(route)) done.push(route);
+    }
+  }
+  // The "page not found" page, in the site's own design too.
+  const notFound = join(outDir, '404.html');
+  if (existsSync(notFound)) {
+    const page = readFileSync(notFound, 'utf8');
+    if (!page.includes(`id="${WRAP_MARKER}"`) && isNextBuilt(page)) {
+      const wrapped = wrapPolicyPage(shell, page, null, ROOT);
+      if (wrapped) {
+        writeFileSync(notFound, wrapped);
+        done.push('404');
+      }
     }
   }
   return done;

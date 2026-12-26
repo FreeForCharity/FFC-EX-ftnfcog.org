@@ -1,0 +1,43 @@
+/* Faith Temple NFCOG: small display fixes on top of the restored WordPress pages. */
+
+/* Headings and lines that sit on top of a photo stay readable. */
+.page-id-10234 .elementor-element-24c32168 .elementor-heading-title,
+.page-id-10229 .elementor-element-24c32168 .elementor-heading-title,
+.page-id-10215 .elementor-element-24c32168 .elementor-heading-title { color: #fff !important; }
+.page-id-10234 .elementor-top-section:first-child .elementor-heading-title,
+.page-id-10229 .elementor-top-section:first-child .elementor-heading-title,
+.page-id-10215 .elementor-top-section:first-child .elementor-heading-title,
+.page-id-842 .elementor-top-section:first-child .elementor-heading-title,
+.page-id-912 .elementor-top-section:first-child .elementor-heading-title,
+.page-id-6382 .elementor-heading-title,
+.page-id-1186 .elementor-top-section:first-child .elementor-heading-title,
+.page-id-1308 .elementor-top-section:first-child .elementor-heading-title,
+.page-id-10943 .elementor-top-section:first-child .elementor-heading-title {
+  text-shadow: 0 0 4px rgba(0, 0, 0, .95), 0 2px 12px rgba(0, 0, 0, .85), 0 0 28px rgba(0, 0, 0, .6);
+}
+.page-id-912 .elementor-top-section:first-child .elementor-heading-title,
+.page-id-842 .elementor-top-section:first-child .elementor-heading-title { line-height: 1.25; }
+.single .entry-cover-image .entry-title,
+.single .entry-cover-image .entry-meta { text-shadow: 0 1px 6px rgba(0, 0, 0, .9), 0 0 18px rgba(0, 0, 0, .7); }
+
+/* Event pages: calendar buttons and the chosen list view were pale grey on white. */
+.mec-wrap .mec-export-details a.mec-events-gcal,
+.mec-wrap .mec-export-details a.mec-events-button,
+.mec-wrap .mec-events-gcal, .mec-wrap .mec-events-button:not(.mec-booking-button) { color: #333 !important; border-color: #767676 !important; }
+.mec-wrap .mec-booking-button { background-color: #c62828 !important; color: #fff !important; }
+.mec-wrap .mec-totalcal-box .mec-totalcal-view span.mec-totalcalview-selected { background: #c62828 !important; color: #fff !important; }
+
+/* Photo wall: even tiles, so there are no gaps between rows. */
+.page-id-888 #gallery-1 { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; margin: 0; padding: 10px; }
+.page-id-888 #gallery-1 .gallery-item { width: auto; max-width: none; margin: 0; padding: 0; float: none; }
+.page-id-888 #gallery-1 .gallery-icon a, .page-id-888 #gallery-1 .gallery-icon { display: block; }
+.page-id-888 #gallery-1 img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 25%; }
+@media (max-width: 1024px) { .page-id-888 #gallery-1 { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 600px) { .page-id-888 #gallery-1 { grid-template-columns: repeat(2, 1fr); } }
+
+/* This lesson's text ran off the left edge on wide screens. */
+.postid-3398 .wp-block-cover__inner-container { padding: 0 24px; box-sizing: border-box; }
+.postid-3398 .wp-block-cover__inner-container .alignwide { width: 100%; max-width: 1100px; margin-left: auto; margin-right: auto; }
+
+/* Policy links in the footer: easier to tap on a phone. */
+@media (max-width: 781px) { #ffc-standard-footer nav a { display: inline-block; padding: 6px 4px; } }
