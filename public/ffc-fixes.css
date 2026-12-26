@@ -104,3 +104,6 @@ a:focus-visible, button:focus-visible, [role="button"]:focus-visible, .navbar-to
   .wpr-grid, .custom-header .site-branding { opacity: 1 !important; }
   .elementor-toggle .elementor-tab-content { display: block !important; }
 }
+
+/* Download buttons keep one shape when the words wrap. */
+.wp-block-button__link { display: inline-block; }
