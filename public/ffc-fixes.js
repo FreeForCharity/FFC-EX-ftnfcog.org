@@ -46,6 +46,29 @@
       if (q && q.fn.superfish) q(a.parentNode).superfish(a.getAttribute('aria-expanded') === 'true' ? 'hide' : 'show')
       setTimeout(state, 300)
     })
+    // On a touch screen the menu script closes everything when a nested heading
+    // is tapped, so open that one sub-menu here instead.
+    if (a.closest('.sub-menu')) {
+      var touched = false, wasOpen = false
+      a.addEventListener('pointerdown', function (e) {
+        touched = e.pointerType === 'touch'
+        // Read this before the tap's own hover event opens the sub-menu.
+        wasOpen = getComputedStyle(a.parentNode.querySelector('ul')).display !== 'none'
+      })
+      ;['touchstart', 'touchend', 'MSPointerDown', 'click'].forEach(function (type) {
+        a.addEventListener(type, function (e) {
+          if (type === 'click' && !touched) return
+          e.stopImmediatePropagation()
+          if (type !== 'click') return
+          e.preventDefault()
+          var u = a.parentNode.querySelector('ul')
+          if (window.jQuery) jQuery(u).stop(true, true)
+          u.style.display = wasOpen ? 'none' : 'block'
+          a.parentNode.classList.toggle('sfHover', !wasOpen)
+          state()
+        }, true)
+      })
+    }
     a.parentNode.addEventListener('focusin', function () { setTimeout(state, 300) })
     a.parentNode.addEventListener('focusout', function () { setTimeout(state, 1200) })
   })
