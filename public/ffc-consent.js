@@ -16,7 +16,7 @@
  */
 ;(function () {
   var IDS = {
-    gtm: '', // Google Tag Manager container, GTM-XXXXXXX (it carries Google Analytics)
+    gtm: 'GTM-W8RHT46D', // Google Tag Manager container, GTM-XXXXXXX (it carries Google Analytics)
     clarity: '', // Microsoft Clarity project id
     metaPixel: '', // Meta Pixel id
   }
