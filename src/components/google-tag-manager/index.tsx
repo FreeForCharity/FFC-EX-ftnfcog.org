@@ -1,11 +1,13 @@
 'use client'
 
 import Script from 'next/script'
-
-// Google Tag Manager ID
-const GTM_ID = 'GTM-TQ5H8HPR'
+// Single source of truth, shared with the privacy policy's analytics disclosure.
+import { GTM_ID } from '@/lib/analytics.config'
 
 export default function GoogleTagManager() {
+  // No container for this site yet: render nothing, so no tag is requested.
+  if (GTM_ID.trim() === '') return null
+
   return (
     <>
       {/* Google Tag Manager Script - loaded with lazyOnload for better performance */}
@@ -28,6 +30,8 @@ export default function GoogleTagManager() {
 
 // Export a component for the noscript iframe that goes in the body
 export function GoogleTagManagerNoScript() {
+  if (GTM_ID.trim() === '') return null
+
   return (
     <noscript>
       <iframe

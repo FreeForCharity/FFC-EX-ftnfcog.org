@@ -1,22 +1,23 @@
 import type { Metadata } from 'next'
-import { siteUrl } from '@/lib/site.config'
+import { siteConfig } from '@/lib/site.config'
+import ContactDetails from '@/components/policy/ContactDetails'
 import Link from 'next/link'
+import { pageMetadata } from '@/lib/pageMetadata'
 
-export const metadata: Metadata = {
-  title: 'Cookie Policy | Free For Charity',
-  description: 'Cookie Policy for Free For Charity website',
-  // Own canonical: without it Next inherits the layout's, which points at the home page.
-  alternates: { canonical: siteUrl('/cookie-policy') },
-}
+export const metadata: Metadata = pageMetadata({
+  title: 'Cookie Policy',
+  description: `Cookie Policy for ${siteConfig.name}`,
+  path: '/cookie-policy',
+})
 
 // Update this date when the policy changes
-const LAST_UPDATED = 'August 30, 2026'
+const LAST_UPDATED = 'December 26, 2026'
 
 export default function CookiePolicy() {
   return (
     <main id="main-content" className="pt-[140px] pb-[54px]">
       <div className="py-[27px] w-[90%] md:w-[80%] mx-auto">
-        <div id="aria-font">
+        <div className="aria-font">
           <h1 className="text-[30px] text-[#333] pb-[10px] leading-[1em] font-[500]">
             <strong>Cookie Policy</strong>
           </h1>
@@ -110,18 +111,18 @@ export default function CookiePolicy() {
             <strong>3.2 Functional Cookies (Always Active)</strong>
           </p>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            These cookies enable essential functionality such as donation processing and application
-            forms. They are necessary for these services to work and cannot be disabled if you wish
-            to use these features.
+            These cookies enable essential functionality such as donation processing and our contact
+            and prayer request forms. They are necessary for these services to work and cannot be
+            disabled if you wish to use these features.
           </p>
 
           {/* Microsoft Forms */}
           <div className="bg-gray-50 p-4 rounded-lg mb-4">
             <h4 className="font-semibold mb-2 text-[#333]">Microsoft Forms</h4>
             <p className="text-sm mb-2 text-[#666]">
-              Used for our charity application form. Microsoft Forms may load additional third-party
-              services (including HubSpot) for form analytics and feedback collection. These
-              services are controlled by Microsoft.
+              Used for the contact and prayer request forms we publish. Microsoft Forms may load
+              additional third-party services (including HubSpot) for form analytics and feedback
+              collection. These services are controlled by Microsoft.
             </p>
             <div className="overflow-x-auto">
               <table className="w-full text-sm">
@@ -135,8 +136,10 @@ export default function CookiePolicy() {
                 <tbody>
                   <tr className="border-b">
                     <td className="py-2 pr-4 font-mono text-[#666]">Microsoft Forms</td>
-                    <td className="py-2 pr-4 text-[#666]">Charity application form processing</td>
-                    <td className="py-2 text-[#666]">When application modal opened</td>
+                    <td className="py-2 pr-4 text-[#666]">
+                      Contact and prayer request form processing
+                    </td>
+                    <td className="py-2 text-[#666]">When you open one of our forms</td>
                   </tr>
                   <tr>
                     <td className="py-2 pr-4 font-mono text-[#666]">
@@ -154,7 +157,7 @@ export default function CookiePolicy() {
                 href="https://privacy.microsoft.com/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-blue-600 hover:underline"
+                className="text-blue-600 underline"
               >
                 https://privacy.microsoft.com/
               </a>
@@ -165,7 +168,7 @@ export default function CookiePolicy() {
                 href="https://legal.hubspot.com/privacy-policy"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-blue-600 hover:underline"
+                className="text-blue-600 underline"
               >
                 https://legal.hubspot.com/privacy-policy
               </a>
@@ -176,7 +179,7 @@ export default function CookiePolicy() {
           <div className="bg-gray-50 p-4 rounded-lg mb-4">
             <h4 className="font-semibold mb-2 text-[#333]">Zeffy Donation Platform</h4>
             <p className="text-sm mb-2 text-[#666]">
-              Zero-fee donation processing platform embedded on our website to accept donations.
+              Zero-fee donation platform used for donation forms we embed on this website.
             </p>
             <div className="overflow-x-auto">
               <table className="w-full text-sm">
@@ -191,7 +194,7 @@ export default function CookiePolicy() {
                   <tr>
                     <td className="py-2 pr-4 font-mono text-[#666]">Zeffy</td>
                     <td className="py-2 pr-4 text-[#666]">Donation form and payment processing</td>
-                    <td className="py-2 text-[#666]">Embedded on donation section</td>
+                    <td className="py-2 text-[#666]">When a page shows a Zeffy donation form</td>
                   </tr>
                 </tbody>
               </table>
@@ -202,12 +205,20 @@ export default function CookiePolicy() {
                 href="https://www.zeffy.com/privacy"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-blue-600 hover:underline"
+                className="text-blue-600 underline"
               >
                 https://www.zeffy.com/privacy
               </a>
             </p>
           </div>
+
+          {/* Stripe and YouTube */}
+          <h4 className="font-semibold mb-2 text-[#333]">Stripe and YouTube</h4>
+          <p className="text-sm mb-2 text-[#666]">
+            Our Give link opens a donation page on Stripe&apos;s own site, where Stripe&apos;s
+            cookies and privacy policy apply. Our sermon videos come from YouTube&apos;s
+            privacy-enhanced player, which may set cookies when you play a video.
+          </p>
 
           {/* 3.3 Analytics Cookies */}
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500] mt-[1em]">
@@ -286,7 +297,7 @@ export default function CookiePolicy() {
                 href="https://policies.google.com/privacy"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-blue-600 hover:underline"
+                className="text-blue-600 underline"
               >
                 https://policies.google.com/privacy
               </a>
@@ -329,7 +340,7 @@ export default function CookiePolicy() {
                 href="https://privacy.microsoft.com/en-us/privacystatement"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-blue-600 hover:underline"
+                className="text-blue-600 underline"
               >
                 https://privacy.microsoft.com/privacystatement
               </a>
@@ -382,7 +393,7 @@ export default function CookiePolicy() {
                 href="https://www.facebook.com/privacy/policy/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-blue-600 hover:underline"
+                className="text-blue-600 underline"
               >
                 https://www.facebook.com/privacy/policy/
               </a>
@@ -462,7 +473,7 @@ export default function CookiePolicy() {
                 href="https://tools.google.com/dlpage/gaoptout"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-blue-600 hover:underline"
+                className="text-blue-600 underline"
               >
                 Google Analytics Opt-out Browser Add-on
               </a>
@@ -473,7 +484,7 @@ export default function CookiePolicy() {
                 href="https://www.facebook.com/settings/?tab=ads"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-blue-600 hover:underline"
+                className="text-blue-600 underline"
               >
                 Facebook Ad Settings
               </a>
@@ -524,23 +535,7 @@ export default function CookiePolicy() {
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
             If you have questions about our use of cookies, please contact us:
           </p>
-          <ul className="list-inside list-disc space-y-[4px] pb-[1em]">
-            <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
-              <strong>Email:</strong>{' '}
-              <a href="mailto:privacy@freeforcharity.org" className="text-blue-600 hover:underline">
-                privacy@freeforcharity.org
-              </a>
-            </li>
-            <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
-              <strong>Emergency Contact:</strong> Clarke Moyer
-            </li>
-            <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
-              <strong>Phone:</strong>{' '}
-              <a href="tel:520-222-8104" className="text-blue-600 hover:underline">
-                520-222-8104
-              </a>
-            </li>
-          </ul>
+          <ContactDetails />
 
           {/* Section 8 */}
           <ol className="list-decimal list-inside pb-[1em]" start={8}>
@@ -552,7 +547,7 @@ export default function CookiePolicy() {
           </ol>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
             For more information about how we handle your personal data, please see our{' '}
-            <Link href="/privacy-policy" className="text-blue-600 hover:underline">
+            <Link href="/privacy-policy" className="text-blue-600 underline">
               Privacy Policy
             </Link>
             .

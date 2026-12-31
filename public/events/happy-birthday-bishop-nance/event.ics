@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Faith Temple NFCOG//ftnfcog.org//EN
+BEGIN:VEVENT
+UID:happy-birthday-bishop-nance@ftnfcog.org
+DTSTAMP:20261226T000000Z
+DTSTART:20270907T040000Z
+DTEND:20270908T035500Z
+SUMMARY:Happy Birthday Bishop Nance
+URL:https://ftnfcog.org/events/happy-birthday-bishop-nance/
+END:VEVENT
+END:VCALENDAR
