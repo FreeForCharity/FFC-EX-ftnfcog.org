@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Faith Temple NFCOG//ftnfcog.org//EN
+BEGIN:VEVENT
+UID:happy-birthday-mother-victoria-nance@ftnfcog.org
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:Happy Birthday Mother Victoria Nance
+URL:https://ftnfcog.org/events/happy-birthday-mother-victoria-nance/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Faith Temple NFCOG//ftnfcog.org//EN
+BEGIN:VEVENT
+UID:happy-birthday-elder-landzaat-wright@ftnfcog.org
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:Happy Birthday Elder Landzaat Wright
+URL:https://ftnfcog.org/events/happy-birthday-elder-landzaat-wright/
+END:VEVENT
+END:VCALENDAR

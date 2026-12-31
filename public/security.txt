@@ -5,16 +5,15 @@
 # Expires must be a future RFC 3339 datetime. The included GitHub Action opens
 # an issue when the date gets close.
 #
-# One deploy serves one origin+prefix. With no public/CNAME this site is served
-# from the GitHub Pages project path, so only those Canonical/Policy/
-# Acknowledgments lines are listed; at custom-domain cutover replace them with
-# the domain's root URLs. scripts/check-drift.mjs derives which variant it
-# expects from public/CNAME and enforces matching payloads.
+# One deploy serves one origin+prefix. public/CNAME names ftnfcog.org, so the
+# Canonical/Policy/Acknowledgments lines use that domain's root.
+# scripts/check-drift.mjs derives which variant it expects from public/CNAME
+# and enforces matching payloads.
 
 Contact: mailto:admin@ftnfcog.org
 Expires: 2027-12-31T00:00:00.000Z
 Preferred-Languages: en
-Canonical: https://freeforcharity.github.io/FFC-EX-ftnfcog.org/.well-known/security.txt
-Canonical: https://freeforcharity.github.io/FFC-EX-ftnfcog.org/security.txt
-Policy: https://freeforcharity.github.io/FFC-EX-ftnfcog.org/vulnerability-disclosure-policy
-Acknowledgments: https://freeforcharity.github.io/FFC-EX-ftnfcog.org/security-acknowledgements
+Canonical: https://ftnfcog.org/.well-known/security.txt
+Canonical: https://ftnfcog.org/security.txt
+Policy: https://ftnfcog.org/vulnerability-disclosure-policy
+Acknowledgments: https://ftnfcog.org/security-acknowledgements
